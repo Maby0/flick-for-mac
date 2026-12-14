@@ -17,6 +17,11 @@ no network requests of any kind.
 
 Requires macOS 14 or later.
 
+### Download
+
+Get `Flick-<version>.zip` from the [latest release](https://github.com/Maby0/flick-for-mac/releases/latest),
+unzip it and move `Flick.app` to Applications. The download is for Apple silicon Macs.
+
 ### Build from source
 
 ```sh
