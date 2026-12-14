@@ -1,0 +1,16 @@
+# Keeps FlickCore cross-platform: builds and tests it on Linux, where Apple-only
+# frameworks don't exist. Package.swift declares only FlickCore (+ tests) off macOS.
+name: FlickCore on Linux
+on:
+  push:
+  pull_request:
+jobs:
+  core-linux:
+    runs-on: ubuntu-latest
+    container: swift:6.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build FlickCore
+        run: swift build --target FlickCore
+      - name: Test FlickCore
+        run: swift test
